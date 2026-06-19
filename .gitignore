@@ -1,6 +1,0 @@
-# VS Code
-.vscode/
-
-# Local scripts and temporary files
-push_project.bat
-*.log
